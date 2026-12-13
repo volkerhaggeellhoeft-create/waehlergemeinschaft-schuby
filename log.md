@@ -1,5 +1,9 @@
 # Änderungsprotokoll – WGS Schuby Webseite
 
+## 13.12.2026 20:47 Uhr
+News: 1. Termine: 1 GV/4 Ausschuss/1 WG. Personen: 9 (0 neue Fotos). Flyer: WGS Winter Flyer. Startseite: 2 Absatz/Absätze.
+Bearbeitet von: Volker Hagge Ellhöft
+
 ## 13.12.2026 20:45 Uhr
 News: 1. Termine: 1 GV/4 Ausschuss/1 WG. Personen: 9 (0 neue Fotos). Flyer: WGS Winter Flyer. Startseite: 2 Absatz/Absätze.
 Bearbeitet von: Volker Hagge Ellhöft
