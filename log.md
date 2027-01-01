@@ -1,5 +1,9 @@
 # Änderungsprotokoll – WGS Schuby Webseite
 
+## 01.01.2027 04:47 Uhr
+Flyer automatisch ins Archiv verschoben (Ablaufdatum 2026-12-31 überschritten).
+Bearbeitet von: System (automatisch)
+
 ## 27.12.2026 21:48 Uhr
 News: 1. Termine: 0 GV/0 Ausschuss/1 WG. Personen: 9 (0 neue Fotos). Flyer: WGS Winter Flyer. Startseite: 2 Absatz/Absätze.
 Bearbeitet von: Volker Hagge Ellhöft
