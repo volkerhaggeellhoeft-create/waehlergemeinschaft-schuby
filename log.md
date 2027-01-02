@@ -1,5 +1,9 @@
 # Änderungsprotokoll – WGS Schuby Webseite
 
+## 02.01.2027 04:47 Uhr
+Flyer automatisch ins Archiv verschoben (Ablaufdatum 2026-12-31 überschritten).
+Bearbeitet von: System (automatisch)
+
 ## 01.01.2027 04:47 Uhr
 Flyer automatisch ins Archiv verschoben (Ablaufdatum 2026-12-31 überschritten).
 Bearbeitet von: System (automatisch)
